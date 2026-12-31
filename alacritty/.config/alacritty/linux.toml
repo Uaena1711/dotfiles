@@ -1,0 +1,5 @@
+[window]
+decorations = "None" # no title bar; "Full" brings it back
+
+[font]
+size = 14

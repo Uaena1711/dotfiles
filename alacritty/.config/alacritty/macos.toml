@@ -1,0 +1,6 @@
+[window]
+decorations = "Buttonless"
+option_as_alt = "Both"
+
+[font]
+size = 18
